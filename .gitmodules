@@ -19,3 +19,6 @@
 [submodule "DecisionDiagrams"]
 	path = DecisionDiagrams
 	url = git@github.com:Augists/DecisionDiagrams.git
+[submodule "NDD-reuse"]
+	path = NDD-reuse
+	url = git@github.com:Augists/NDD.git
